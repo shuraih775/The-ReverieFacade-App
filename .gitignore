@@ -1,0 +1,9 @@
+
+
+expo-env.d.ts
+# @end expo-cli
+node_modules
+.expo
+.vscode
+google-services.json
+FirebaseConfig.ts
